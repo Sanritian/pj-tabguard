@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TabGuard</string>
+    <string name="desc">把设置界面左侧焦点锁在第二项，无法移到小程序选项卡。</string>
+</resources>
